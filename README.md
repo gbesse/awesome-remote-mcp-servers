@@ -8,7 +8,13 @@
 
 <sup><a href="https://glama.ai/advertise">Ad</a></sup>
 
-A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.h
+A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.
+
+**FR** Avant de choisir un serveur distant, vérifier que l’URL, le mode d’authentification et la version attendue correspondent au client. Les badges du catalogue sont des signaux du répertoire tiers. Consulter la documentation du serveur pour les prérequis, les quotas et les données envoyées.
+
+**EN** Before choosing a remote server, verify that the URL, authentication mode and expected protocol version match the client. Catalog badges are third-party directory signals. Check the server documentation for prerequisites, quotas and data sent.
+
+**ES** Antes de elegir un servidor remoto, comprobar que la URL, el modo de autenticación y la versión esperada coincidan con el cliente. Las insignias del catálogo son señales del directorio externo. Consultar la documentación del servidor para conocer requisitos, cuotas y datos enviados.
 
 Looking for servers you run yourself? See [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers).
 
